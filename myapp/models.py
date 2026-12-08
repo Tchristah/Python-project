@@ -33,4 +33,4 @@ class Tag(models.Model):
         ordering = ["name"] # newest first
 
     def __str__(self):
-        return self.title
+        return self.name
