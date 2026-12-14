@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "auxly": {
+      "command": "node",
+      "args": [
+        "c:\\Users\\STUDENT\\.vscode\\extensions\\tzamun-arabia.auxly-extension-0.1.8\\dist\\mcp-server\\index.js"
+      ],
+      "env": {
+        "AUXLY_WORKSPACE_PATH": "c:\\Users\\STUDENT\\python project\\python-learning",
+        "AUXLY_API_URL": "https://auxly.tzamun.com"
+      }
+    }
+  },
+  "python-envs.defaultEnvManager": "ms-python.python:system"
+}
